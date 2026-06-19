@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Time with GOD",
+  "description": "An interactive Bible app with memory verse recitation, daily character messages, scripture quizzes, and clear doctrinal insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
